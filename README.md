@@ -16,4 +16,5 @@ A simple console-based Java application to manage student records.
 ## ▶️ How to Run
 Use any online Java compiler or IDE (like IntelliJ, VS Code, or OneCompiler).
 
-**Working Demo:** https://onecompiler.com/java/abcd1234
+**Working Demo:** 
+https://www.programiz.com/online-compiler/0zElNxFtz2hi9
